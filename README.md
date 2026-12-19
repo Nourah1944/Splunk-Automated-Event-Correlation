@@ -1,10 +1,6 @@
 Splunk Automated Event Correlation
 
-
-
 Project Overview
-
-
 
 This project demonstrates automated security event correlation and alerting using Splunk Enterprise to detect suspicious authentication activity in a Windows environment.
 
